@@ -47,12 +47,12 @@ export function HomePage() {
 							}}
 						/>
 					</div>
-					<div className="text-xs my-2 opacity-60 font-light">step1.dev starter</div>
+					<div className="text-xs my-2 opacity-60 font-light">TanStack Starter</div>
 					<h1 className="text-lg font-bold mb-5">Blank Project</h1>
 
 					<div className="mt-4 text-xs rounded-full opacity-60 font-light">
 						<SparkleIcon size={12} className="inline mr-1 -mt-0.5" />
-						<span>Tell Step1 AI what to do next.</span>
+						<span>Tell AI what to do next.</span>
 					</div>
 					<p className="opacity-20 font-light text-xs text-center">
 						{serverTimeQuery.isLoading

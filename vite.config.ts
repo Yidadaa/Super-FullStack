@@ -27,7 +27,7 @@ export default defineConfig({
 		tailwindcss(),
 	],
 	nitro: {
-		preset: "deno-deploy",
+		preset: "cloudflare-pages",
 	},
 	build: {
 		sourcemap: "hidden",
