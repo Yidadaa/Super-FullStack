@@ -1,0 +1,6 @@
+.tanstack
+.output
+.vercel
+node_modules
+dist
+*.tsbuildinfo
