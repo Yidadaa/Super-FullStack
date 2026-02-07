@@ -1,8 +1,11 @@
 # Project Init
 
-Execute steps 1-4 sequentially. For each step, fetch the linked doc, prompt user to choose, then configure accordingly.
+> **Primary reference**: Always follow `docs/skills/guideline.md` for dev workflow, testing strategy, and planning conventions.
 
-1. **Deployment** — Fetch https://nitro.build/deploy → ask user to pick a target → configure
-2. **Database** — Fetch https://orm.drizzle.team/docs/get-started → ask user to pick a DB → configure Drizzle
-3. **Auth** — Fetch https://www.better-auth.com/llms.txt → ask user to pick features → configure Better Auth
-4. **Env** — Update `src/env.ts` with all required env vars from steps 1-3
+Run steps 1–5 in order. For steps 1–3: fetch the linked doc, ask user to choose, then configure.
+
+1. **Deploy** — Fetch https://nitro.build/deploy → user picks target → configure preset
+2. **DB** — Fetch https://orm.drizzle.team/docs/get-started → user picks DB → configure Drizzle
+3. **Auth** — Fetch https://www.better-auth.com/llms.txt → user picks features → configure Better Auth
+4. **Env** — Collect all env vars from steps 1–3 → update `src/env.ts`
+5. **Finalize** — Add `docs/skills/*.md` refs + TDD/BDD workflow to coding guideline (AGENTS.md etc.) → commit all

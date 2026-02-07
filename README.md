@@ -1,39 +1,21 @@
-# TanStack Full-Stack Starter
+# Super Full-Stack
 
-**Agent-first** full-stack TypeScript starter. Clone it, point your AI agent at `docs/init.md`, and talk your way to a production app.
+**One prompt to production.** Open your AI editor, paste one sentence, and get a fully configured full-stack TypeScript app — deployment, database, auth, everything.
 
-No manual configuration. No boilerplate copy-paste. You describe what you want — the agent builds it.
-
-## Why Agent First?
-
-Traditional starters make you choose upfront: pick a database, wire up auth, configure deployment — all before writing a single line of business logic. That's backwards in the age of AI.
-
-This starter flips the model:
-
-1. **Ship the skeleton** — routing, API layer, UI primitives, type safety, and code quality are pre-wired and ready
-2. **Let the agent handle setup** — `docs/init.md` is a structured playbook that any AI coding agent can follow to configure deployment, database, and auth interactively
-3. **You make decisions, the agent writes code** — pick Postgres or SQLite, Cloudflare or Vercel, email/password or OAuth — the agent fetches the docs, asks your preference, and configures everything
-
-The result: you go from `git clone` to a fully configured, deployable full-stack app in one conversation.
-
-## Get Started — Talk to Your Agent
-
-```bash
-git clone <repo-url> my-app && cd my-app
-pnpm install
-```
-
-Then open your AI-powered editor (Cursor, Windsurf, Claude Code, Copilot, OpenCode, etc.) and say:
+**Copy this into any AI-powered editor** (Cursor, Windsurf, Claude Code, Copilot, OpenCode, etc.):
 
 ```
-Read docs/init.md and walk me through the project setup.
+Clone https://github.com/Yidadaa/Super-FullStack, run pnpm install, then read docs/init.md and walk me through the project setup.
 ```
 
-That's it. The agent takes over from here.
+That's it. The agent clones the repo, installs dependencies, and walks you through configuring deployment, database, and auth — all in one conversation.
 
-### What Happens Next
+## How It Works
 
-The agent reads [`docs/init.md`](docs/init.md) — a 4-step sequential playbook:
+This is an **agent-first** starter. No manual configuration, no boilerplate copy-paste. The AI agent does the work — you make decisions.
+
+1. **The skeleton is ready** — routing, API layer, UI primitives, type safety, and code quality are pre-wired
+2. **The agent reads [`docs/init.md`](docs/init.md)** — a structured playbook that guides it through 4 setup steps:
 
 | Step | Agent Action | You Decide |
 |------|-------------|------------|
@@ -42,7 +24,9 @@ The agent reads [`docs/init.md`](docs/init.md) — a 4-step sequential playbook:
 | **3. Auth** | Fetches [Better Auth llms.txt](https://www.better-auth.com/llms.txt) | Email/password, OAuth, magic link, 2FA, sessions, … |
 | **4. Env** | Consolidates all env vars into `src/env.ts` | — |
 
-Each step: the agent fetches live documentation, presents your options, and configures the project based on your choice. Fully interactive, zero guesswork.
+3. **You talk, the agent codes** — pick Postgres or SQLite, Cloudflare or Vercel, email/password or OAuth — the agent fetches live docs, asks your preference, and configures everything
+
+The result: `git clone` → fully configured, deployable full-stack app — in one conversation.
 
 ## Tech Stack
 
