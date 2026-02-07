@@ -1,5 +1,5 @@
 {
-	"name": "tanstack-template",
+	"name": "super-fullstack",
 	"version": "1.0.0",
 	"description": "",
 	"type": "module",
@@ -11,12 +11,11 @@
 		"lint:check": "biome check .",
 		"format": "biome format --write .",
 		"typecheck": "tsc -b --pretty --noEmit",
-		"preview": "cd dist && deno run --allow-read=. --allow-net --allow-env ./server/index.ts",
 		"prepare": "husky"
 	},
 	"keywords": [],
 	"author": "",
-	"license": "ISC",
+	"license": "MIT",
 	"packageManager": "pnpm@10.14.0",
 	"dependencies": {
 		"@hookform/resolvers": "^5.2.2",
