@@ -1,9 +1,9 @@
-import { initTRPC } from "@trpc/server";
-import superjson from "superjson";
-import { type TRPCContext } from "./context";
+import { initTRPC } from "@trpc/server"
+import superjson from "superjson"
+import type { TRPCContext } from "./context"
 
 export const t = initTRPC.context<TRPCContext>().create({
-  transformer: superjson,
-});
+	transformer: superjson,
+})
 
-export const createTRPCRouter = t.router;
+export const createTRPCRouter = t.router

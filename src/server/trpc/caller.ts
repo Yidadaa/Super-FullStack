@@ -1,6 +1,6 @@
 import { getRequestHeaders } from "@tanstack/react-start/server";
-import { appRouter, type AppRouter } from "./router";
 import { createTRPCContext } from "./context";
+import { appRouter } from "./router";
 
 export function createCaller() {
   const headers = getRequestHeaders();

@@ -1,8 +1,8 @@
-import { createTRPCRouter } from "./procedure";
-import { exampleRouter } from "./routes/example";
+import { createTRPCRouter } from "./procedure"
+import { exampleRouter } from "./routes/example"
 
 export const appRouter = createTRPCRouter({
-  example: exampleRouter,
-});
+	example: exampleRouter,
+})
 
-export type AppRouter = typeof appRouter;
+export type AppRouter = typeof appRouter

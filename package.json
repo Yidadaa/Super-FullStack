@@ -7,7 +7,10 @@
     "dev": "vite dev",
     "build": "vite build",
     "start": "vite preview",
-    "lint": "tsc -b --pretty --noEmit",
+    "lint": "biome check --write .",
+    "lint:check": "biome check .",
+    "format": "biome format --write .",
+    "typecheck": "tsc -b --pretty --noEmit",
     "preview": "cd dist && deno run --allow-read=. --allow-net --allow-env ./server/index.ts"
   },
   "keywords": [],
@@ -74,6 +77,7 @@
   "devDependencies": {
     "@babel/core": "^7.28.6",
     "@babel/plugin-syntax-typescript": "^7.28.6",
+    "@biomejs/biome": "^2.3.14",
     "@types/node": "^25.0.3",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",

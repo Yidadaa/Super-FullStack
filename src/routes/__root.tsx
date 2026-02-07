@@ -1,8 +1,7 @@
 /// <reference types="vite/client" />
-import { Outlet, createRootRoute, Scripts } from "@tanstack/react-router";
-
-import globalCss from "@/styles/global.css?url";
+import { createRootRoute, Outlet, Scripts } from "@tanstack/react-router";
 import { TrpcProvider } from "@/client/trpc/provider";
+import globalCss from "@/styles/global.css?url";
 
 export const Route = createRootRoute({
   component: RootDocument,
@@ -10,7 +9,7 @@ export const Route = createRootRoute({
 
 function RootDocument() {
   return (
-    <html>
+    <html lang="en">
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />

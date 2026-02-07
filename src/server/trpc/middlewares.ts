@@ -1,6 +1,6 @@
 import { t } from "./init";
 
-export const authMiddleware = t.middleware(({ ctx, next }) => {
+export const authMiddleware = t.middleware(({ next }) => {
   return next({
     ctx: {},
   });
@@ -47,5 +47,5 @@ export const loggingMiddleware = t.middleware(
 
       throw error;
     }
-  }
+  },
 );

@@ -1,14 +1,14 @@
 // src/router.tsx
-import { createRouter } from "@tanstack/react-router";
-import { routeTree } from "./routeTree.gen";
-import { NotFound } from "./components/not-found";
+import { createRouter } from "@tanstack/react-router"
+import { NotFound } from "./components/not-found"
+import { routeTree } from "./routeTree.gen"
 
 export function getRouter() {
-  const router = createRouter({
-    routeTree,
-    scrollRestoration: true,
-    defaultNotFoundComponent: NotFound,
-  });
+	const router = createRouter({
+		routeTree,
+		scrollRestoration: true,
+		defaultNotFoundComponent: NotFound,
+	})
 
-  return router;
+	return router
 }

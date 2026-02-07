@@ -1,7 +1,7 @@
 // src/routes/index.tsx
-import { trpcClient } from "@/client/trpc";
-import { HomePage } from "@/client/views/home";
+
 import { createFileRoute } from "@tanstack/react-router";
+import { HomePage } from "@/client/views/home";
 
 export const Route = createFileRoute("/")({
   component: Home,
