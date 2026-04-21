@@ -2,7 +2,7 @@
 
 > **Primary reference**: Always follow `docs/skills/guideline.md` for dev workflow, testing strategy, and planning conventions.
 
-Run steps 1–5 in order. For steps 1–3: fetch the linked doc, ask user to choose, then configure.
+Run steps 1–5 in order. For steps 1–3: fetch the linked doc, ask user to choose with interactive input, then configure.
 
 1. **Deploy** — Fetch https://nitro.build/deploy → user picks target → configure preset
 2. **DB** — Fetch https://orm.drizzle.team/docs/get-started → user picks DB → configure Drizzle
